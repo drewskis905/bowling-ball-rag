@@ -1,0 +1,101 @@
+[
+    {
+        "brand": "Storm",
+        "name": "Equinox",
+        "description": "EQUINOX\nCOVERSTOCK: A1S™ Pearl Reactive\nWEIGHTBLOCK: Solarion™ A.I. Core\nFACTORY FINISH: Power Edge™\nBALL COLOR: Goldenrod/Deep Violet/\nChromium\nFRAGRANCE: Blueberry Crumble\nSKU: VEQ",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.47,
+                "differential": 0.054,
+                "psa": 0.016
+            },
+            "15 lb": {
+                "rg": 2.48,
+                "differential": 0.054,
+                "psa": 0.018
+            },
+            "14 lb": {
+                "rg": 2.49,
+                "differential": 0.053,
+                "psa": 0.017
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differential": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differential": 0.031,
+                "psa": 0.009
+            }
+        },
+        "source_page": 4
+    },
+    {
+        "brand": "Storm",
+        "name": "Ion Max",
+        "description": "ION MAX\nCOVERSTOCK: NRG™ Solid Reactive\nWEIGHTBLOCK: Element™ Max\nA.I. Core\nFACTORY FINISH: 2000-grit Abralon®\nBALL COLOR: Neon Pink/Indigo/ White\nFRAGRANCE: Strawberry Milkshake\nSKU: VIO",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.47,
+                "differential": 0.053,
+                "psa": 0.013
+            },
+            "15 lb": {
+                "rg": 2.47,
+                "differential": 0.055,
+                "psa": 0.014
+            },
+            "14 lb": {
+                "rg": 2.49,
+                "differential": 0.053,
+                "psa": 0.01
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differential": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differential": 0.031,
+                "psa": 0.009
+            }
+        },
+        "source_page": 4
+    },
+    {
+        "brand": "Storm",
+        "name": "Ion Pro",
+        "description": "ION PRO\nCOVERSTOCK: TX-16™ Hybrid Reactive\nWEIGHTBLOCK: Element™ Tour\nA.I. Core\nFACTORY FINISH: 4000-grit Abralon®\nBALL COLOR: Navy/Carbon/Steel\nFRAGRANCE: Kiwi Tart\nSKU: VIP",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.47,
+                "differential": 0.035,
+                "psa": 0.013
+            },
+            "15 lb": {
+                "rg": 2.47,
+                "differential": 0.035,
+                "psa": 0.014
+            },
+            "14 lb": {
+                "rg": 2.51,
+                "differential": 0.036,
+                "psa": 0.01
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differential": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differential": 0.031,
+                "psa": 0.009
+            }
+        },
+        "source_page": 4
+    }
+]
