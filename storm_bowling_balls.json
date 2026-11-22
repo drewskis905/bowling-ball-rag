@@ -3,7 +3,33 @@
         "brand": "Storm",
         "name": "Equinox",
         "description": "™\nEQUINOX\nCOVERSTOCK: A1S™ Pearl Reactive\nWEIGHTBLOCK: Solarion™ A.I. Core\nFACTORY FINISH: Power Edge™\nBALL COLOR: Goldenrod/Deep Violet/\nChromium\nFRAGRANCE: Blueberry Crumble\nSKU: VEQ",
-        "specifications": "RG DIFF PSA\n16 lb 2.47 .054 .016\n15 lb 2.48 .054 .018\n14 lb 2.49 .053 .017\n13 lb 2.56 .034 .011\n12 lb 2.58 .031 .009",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.47,
+                "differntial": 0.054,
+                "psa": 0.016
+            },
+            "15 lb": {
+                "rg": 2.48,
+                "differntial": 0.054,
+                "psa": 0.018
+            },
+            "14 lb": {
+                "rg": 2.49,
+                "differntial": 0.053,
+                "psa": 0.017
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differntial": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differntial": 0.031,
+                "psa": 0.009
+            }
+        },
         "variants": [],
         "source_page": 4
     },
@@ -11,7 +37,33 @@
         "brand": "Storm",
         "name": "Ion Max",
         "description": "™\nION MAX\nCOVERSTOCK: NRG™ Solid Reactive\nWEIGHTBLOCK: Element™ Max\nA.I. Core\nFACTORY FINISH: 2000-grit Abralon®\nBALL COLOR: Neon Pink/Indigo/ White\nFRAGRANCE: Strawberry Milkshake\nSKU: VIO",
-        "specifications": "RG DIFF PSA\n16 lb 2.47 .053 .013\n15 lb 2.47 .055 .014\n14 lb 2.49 .053 .010\n13 lb 2.56 .034 .011\n12 lb 2.58 .031 .009",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.47,
+                "differntial": 0.053,
+                "psa": 0.013
+            },
+            "15 lb": {
+                "rg": 2.47,
+                "differntial": 0.055,
+                "psa": 0.014
+            },
+            "14 lb": {
+                "rg": 2.49,
+                "differntial": 0.053,
+                "psa": 0.01
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differntial": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differntial": 0.031,
+                "psa": 0.009
+            }
+        },
         "variants": [],
         "source_page": 4
     },
@@ -19,7 +71,33 @@
         "brand": "Storm",
         "name": "Ion Pro",
         "description": "™\nION PRO\nCOVERSTOCK: TX-16™ Hybrid Reactive\nWEIGHTBLOCK: Element™ Tour\nA.I. Core\nFACTORY FINISH: 4000-grit Abralon®\nBALL COLOR: Navy/Carbon/Steel\nFRAGRANCE: Kiwi Tart\nSKU: VIP",
-        "specifications": "RG DIFF PSA\n16 lb 2.47 .035 .013\n15 lb 2.47 .035 .014\n14 lb 2.51 .036 .010\n13 lb 2.56 .034 .011\n12 lb 2.58 .031 .009",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.47,
+                "differntial": 0.035,
+                "psa": 0.013
+            },
+            "15 lb": {
+                "rg": 2.47,
+                "differntial": 0.035,
+                "psa": 0.014
+            },
+            "14 lb": {
+                "rg": 2.51,
+                "differntial": 0.036,
+                "psa": 0.01
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differntial": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differntial": 0.031,
+                "psa": 0.009
+            }
+        },
         "variants": [],
         "source_page": 4
     },
@@ -27,7 +105,33 @@
         "brand": "Storm",
         "name": "Ion Pro Solid",
         "description": "™\nION PRO SOLID\nCOVERSTOCK: TX-16™ Solid Reactive\nWEIGHTBLOCK: Element™ Tour A.I. Core\nFACTORY FINISH: Power Edge™\nBALL COLOR: Capri Blue\nFRAGRANCE: Blueberry Donut\nSKU: VIS",
-        "specifications": "RG DIFF PSA\n16 lb 2.47 .035 .013\n15 lb 2.47 .035 .014\n14 lb 2.51 .036 .010\n13 lb 2.56 .034 .011\n12 lb 2.58 .031 .009",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.47,
+                "differntial": 0.035,
+                "psa": 0.013
+            },
+            "15 lb": {
+                "rg": 2.47,
+                "differntial": 0.035,
+                "psa": 0.014
+            },
+            "14 lb": {
+                "rg": 2.51,
+                "differntial": 0.036,
+                "psa": 0.01
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differntial": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differntial": 0.031,
+                "psa": 0.009
+            }
+        },
         "variants": [],
         "source_page": 5
     },
@@ -35,7 +139,28 @@
         "brand": "Storm",
         "name": "Level",
         "description": "™\nLEVEL\nCOVERSTOCK: RPM™ Solid\nWEIGHTBLOCK: Equalizer™ A.I. Core\nFACTORY FINISH: 1000-grit Abralon®\nBALL COLOR: Black\nFRAGRANCE: Grapple\nSKU: VLE",
-        "specifications": "RG DIFF\n16 lb 2.58 .028\n15 lb 2.59 .027\n14 lb 2.60 .026\n13 lb 2.62 .011\n12 lb 2.64 .013",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.58,
+                "differntial": 0.028
+            },
+            "15 lb": {
+                "rg": 2.59,
+                "differntial": 0.027
+            },
+            "14 lb": {
+                "rg": 2.6,
+                "differntial": 0.026
+            },
+            "13 lb": {
+                "rg": 2.62,
+                "differntial": 0.011
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differntial": 0.013
+            }
+        },
         "variants": [],
         "source_page": 6
     },
@@ -43,7 +168,33 @@
         "brand": "Storm",
         "name": "Physix Blackout",
         "description": "PHYSIX BLACKOUT\nCOVERSTOCK: NeX™ Pearl Reactive\nWEIGHTBLOCK: Atomic™ A.I. Core\nFACTORY FINISH: 2000-grit Abralon®\nBALL COLOR: Blackout\nFRAGRANCE: Pineapple\nSKU: VYB",
-        "specifications": "RG DIFF PSA\n16 lb 2.47 .056 .018\n15 lb 2.47 .055 .018\n14 lb 2.52 .054 .016\n13 lb 2.56 .034 .011\n12 lb 2.58 .031 .009",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.47,
+                "differntial": 0.056,
+                "psa": 0.018
+            },
+            "15 lb": {
+                "rg": 2.47,
+                "differntial": 0.055,
+                "psa": 0.018
+            },
+            "14 lb": {
+                "rg": 2.52,
+                "differntial": 0.054,
+                "psa": 0.016
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differntial": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differntial": 0.031,
+                "psa": 0.009
+            }
+        },
         "variants": [],
         "source_page": 7
     },
@@ -51,7 +202,28 @@
         "brand": "Storm",
         "name": "Phaze A.I.",
         "description": "™\nPHAZE A.I.\nCOVERSTOCK: TX-16™ Pearl Reactive\nWEIGHTBLOCK: Velocity™ A.I. Core\nFACTORY FINISH: Power Edge™\nBALL COLOR: Ivory/Anchor/Onyx\nFRAGRANCE: Cherry Vanilla Cupcake\nSKU: VZI",
-        "specifications": "RG DIFF\n16 lb 2.47 .053\n15 lb 2.47 .053\n14 lb 2.52 .052\n13 lb 2.58 .047\n12 lb 2.64 .037",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.47,
+                "differntial": 0.053
+            },
+            "15 lb": {
+                "rg": 2.47,
+                "differntial": 0.053
+            },
+            "14 lb": {
+                "rg": 2.52,
+                "differntial": 0.052
+            },
+            "13 lb": {
+                "rg": 2.58,
+                "differntial": 0.047
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differntial": 0.037
+            }
+        },
         "variants": [],
         "source_page": 7
     },
@@ -59,7 +231,28 @@
         "brand": "Storm",
         "name": "Phaze II",
         "description": "™\nPHAZE II\nCOVERSTOCK: TX-16™ Solid Reactive\nWEIGHTBLOCK: Velocity™ Core\nFACTORY FINISH: 3000-grit Abralon®\nBALL COLOR: Red/Blue/Purple\nFRAGRANCE: Red Velvet Cake\nSKU: TZA",
-        "specifications": "RG DIFF\n16 lb 2.48 .051\n15 lb 2.48 .051\n14 lb 2.53 .050\n13 lb 2.59 .045\n12 lb 2.65 .035",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.48,
+                "differntial": 0.051
+            },
+            "15 lb": {
+                "rg": 2.48,
+                "differntial": 0.051
+            },
+            "14 lb": {
+                "rg": 2.53,
+                "differntial": 0.05
+            },
+            "13 lb": {
+                "rg": 2.59,
+                "differntial": 0.045
+            },
+            "12 lb": {
+                "rg": 2.65,
+                "differntial": 0.035
+            }
+        },
         "variants": [],
         "source_page": 7
     },
@@ -67,7 +260,28 @@
         "brand": "Storm",
         "name": "!Q Tour A.I.",
         "description": "™\n!Q TOUR A.I.\nCOVERSTOCK: R2S™ Hybrid Reactive\nWEIGHTBLOCK: C3™ A.I. Core\nFACTORY FINISH: Power Edge™\nBALL COLOR: Emerald/Black\nFRAGRANCE: Apple Cider Donut\nSKU: VQA",
-        "specifications": "RG DIFF\n16 lb 2.48 .037\n15 lb 2.48 .031\n14 lb 2.53 .036\n13 lb 2.58 .047\n12 lb 2.64 .037",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.48,
+                "differntial": 0.037
+            },
+            "15 lb": {
+                "rg": 2.48,
+                "differntial": 0.031
+            },
+            "14 lb": {
+                "rg": 2.53,
+                "differntial": 0.036
+            },
+            "13 lb": {
+                "rg": 2.58,
+                "differntial": 0.047
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differntial": 0.037
+            }
+        },
         "variants": [],
         "source_page": 8
     },
@@ -75,7 +289,28 @@
         "brand": "Storm",
         "name": "!Q Tour 78/U",
         "description": "™\n!Q TOUR 78/U\nCOVERSTOCK: Controll™ 78 Solid Urethane\nWEIGHTBLOCK: C3™ Centripetal Control Core\nFACTORY FINISH: 500-grit Abralon®\nBALL COLOR: Crimson\nFRAGRANCE: N/A\nSKU: VLL",
-        "specifications": "RG DIFF\n16 lb 2.49 .035\n15 lb 2.49 .029\n14 lb 2.54 .034\n13 lb 2.59 .045\n12 lb 2.65 .035",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.49,
+                "differntial": 0.035
+            },
+            "15 lb": {
+                "rg": 2.49,
+                "differntial": 0.029
+            },
+            "14 lb": {
+                "rg": 2.54,
+                "differntial": 0.034
+            },
+            "13 lb": {
+                "rg": 2.59,
+                "differntial": 0.045
+            },
+            "12 lb": {
+                "rg": 2.65,
+                "differntial": 0.035
+            }
+        },
         "variants": [],
         "source_page": 9
     },
@@ -83,7 +318,28 @@
         "brand": "Storm",
         "name": "!Q Tour",
         "description": "™\n!Q TOUR\nCOVERSTOCK: R2S™ Solid Reactive\nWEIGHTBLOCK: C3™ Centripetal Control Core\nFACTORY FINISH: 4000-grit Abralon®\nBALL COLOR: Midnight Blue\nFRAGRANCE: Apple Crisp\nSKU: TQT",
-        "specifications": "RG DIFF\n16 lb 2.49 .035\n15 lb 2.49 .029\n14 lb 2.54 .034\n13 lb 2.59 .045\n12 lb 2.65 .035",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.49,
+                "differntial": 0.035
+            },
+            "15 lb": {
+                "rg": 2.49,
+                "differntial": 0.029
+            },
+            "14 lb": {
+                "rg": 2.54,
+                "differntial": 0.034
+            },
+            "13 lb": {
+                "rg": 2.59,
+                "differntial": 0.045
+            },
+            "12 lb": {
+                "rg": 2.65,
+                "differntial": 0.035
+            }
+        },
         "variants": [],
         "source_page": 9
     },
@@ -91,7 +347,28 @@
         "brand": "Storm",
         "name": "Road Warrior",
         "description": "ROAD WARRIOR\nCOVERSTOCK: R2S™ DEEP Pearl\nWEIGHTBLOCK: Inverted Fe2™ A.I. Core\nFACTORY FINISH: Power Edge™\nBALL COLOR: Sapphire/Steel\nFRAGRANCE: Peppermint Patty\nSKU: VWR",
-        "specifications": "RG DIFF\n16 lb 2.55 .045\n15 lb 2.55 .045\n14 lb 2.55 .045\n13 lb 2.58 .047\n12 lb 2.64 .037",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.55,
+                "differntial": 0.045
+            },
+            "15 lb": {
+                "rg": 2.55,
+                "differntial": 0.045
+            },
+            "14 lb": {
+                "rg": 2.55,
+                "differntial": 0.045
+            },
+            "13 lb": {
+                "rg": 2.58,
+                "differntial": 0.047
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differntial": 0.037
+            }
+        },
         "variants": [],
         "source_page": 10
     },
@@ -99,7 +376,28 @@
         "brand": "Storm",
         "name": "Hy-Road",
         "description": "™\nHY-ROAD\nCOVERSTOCK: R2S™ Hybrid Reactive\nWEIGHTBLOCK: Inverted Fe2™\nTechnology\nFACTORY FINISH: Reacta Gloss™\nBALL COLOR: Black/Ultramarine Blue\nFRAGRANCE: Combination Berry\nSKU: TTY",
-        "specifications": "RG DIFF\n16 lb 2.52 .058\n15 lb 2.57 .046\n14 lb 2.58 .037\n13 lb 2.59 .045\n12 lb 2.65 .035",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.52,
+                "differntial": 0.058
+            },
+            "15 lb": {
+                "rg": 2.57,
+                "differntial": 0.046
+            },
+            "14 lb": {
+                "rg": 2.58,
+                "differntial": 0.037
+            },
+            "13 lb": {
+                "rg": 2.59,
+                "differntial": 0.045
+            },
+            "12 lb": {
+                "rg": 2.65,
+                "differntial": 0.035
+            }
+        },
         "variants": [],
         "source_page": 10
     },
@@ -107,7 +405,28 @@
         "brand": "Storm",
         "name": "Pitch Black",
         "description": "PITCH BLACK\nCOVERSTOCK: Controll™ Solid Urethane\nWEIGHTBLOCK: Capacitor™ Core\nFACTORY FINISH: 1000-grit Abralon®\nBALL COLOR: Pitch Black\nFRAGRANCE: N/A\nSKU: TUB",
-        "specifications": "RG DIFF\n16 lb 2.56 .023\n15 lb 2.57 .022\n14 lb 2.59 .022\n13 lb 2.61 .021\n12 lb 2.63 .021",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.56,
+                "differntial": 0.023
+            },
+            "15 lb": {
+                "rg": 2.57,
+                "differntial": 0.022
+            },
+            "14 lb": {
+                "rg": 2.59,
+                "differntial": 0.022
+            },
+            "13 lb": {
+                "rg": 2.61,
+                "differntial": 0.021
+            },
+            "12 lb": {
+                "rg": 2.63,
+                "differntial": 0.021
+            }
+        },
         "variants": [],
         "source_page": 10
     },
@@ -115,7 +434,28 @@
         "brand": "Storm",
         "name": "Hy-Road 40",
         "description": "™\nHY-ROAD 40\nCOVERSTOCK: A1S™ Pearl Reactive\nWEIGHTBLOCK: Inverted Fe2™ Technology\nFACTORY FINISH: Power Edge™\nBALL COLOR: Teal\nFRAGRANCE: Pineapple Apple Crisp\nSKU: VHY",
-        "specifications": "RG DIFF\n16 lb 2.52 .058\n15 lb 2.57 .046\n14 lb 2.58 .037\n13 lb 2.59 .045\n12 lb 2.65 .035",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.52,
+                "differntial": 0.058
+            },
+            "15 lb": {
+                "rg": 2.57,
+                "differntial": 0.046
+            },
+            "14 lb": {
+                "rg": 2.58,
+                "differntial": 0.037
+            },
+            "13 lb": {
+                "rg": 2.59,
+                "differntial": 0.045
+            },
+            "12 lb": {
+                "rg": 2.65,
+                "differntial": 0.035
+            }
+        },
         "variants": [],
         "source_page": 11
     },
@@ -123,7 +463,36 @@
         "brand": "Storm",
         "name": "Typhoon",
         "description": "™\nTYPHOON\nCOVERSTOCK: Reactor™ Pearl Reactive\nWEIGHTBLOCK: Atmos™ A.I. Core\nFACTORY FINISH: Power Edge™\nBALL COLOR: Royal Purple/Steel\nFRAGRANCE: Grape Punch\nSKU: VTY",
-        "specifications": "RG DIFF\n16 lb 2.53 .042\n15 lb 2.53 .042\n14 lb 2.53 .039\n13 lb 2.58 .047\n12 lb 2.64 .037\n11 lb 2.73 .012\n10 lb 2.77 .015",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.53,
+                "differntial": 0.042
+            },
+            "15 lb": {
+                "rg": 2.53,
+                "differntial": 0.042
+            },
+            "14 lb": {
+                "rg": 2.53,
+                "differntial": 0.039
+            },
+            "13 lb": {
+                "rg": 2.58,
+                "differntial": 0.047
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differntial": 0.037
+            },
+            "11 lb": {
+                "rg": 2.73,
+                "differntial": 0.012
+            },
+            "10 lb": {
+                "rg": 2.77,
+                "differntial": 0.015
+            }
+        },
         "variants": [],
         "source_page": 12
     },
@@ -131,7 +500,36 @@
         "brand": "Storm",
         "name": "Tropical Surge",
         "description": "TROPICAL\n™\nSURGE\nWEIGHTBLOCK: Surge™ Core",
-        "specifications": "RG DIFF\n16 lb 2.57 .025\n15 lb 2.58 .024\n14 lb 2.60 .025\n13 lb 2.62 .021\n12 lb 2.64 .020\n11 lb 2.76 .002\n10 lb 2.80 .002",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.57,
+                "differntial": 0.025
+            },
+            "15 lb": {
+                "rg": 2.58,
+                "differntial": 0.024
+            },
+            "14 lb": {
+                "rg": 2.6,
+                "differntial": 0.025
+            },
+            "13 lb": {
+                "rg": 2.62,
+                "differntial": 0.021
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differntial": 0.02
+            },
+            "11 lb": {
+                "rg": 2.76,
+                "differntial": 0.002
+            },
+            "10 lb": {
+                "rg": 2.8,
+                "differntial": 0.002
+            }
+        },
         "variants": [
             {
                 "name": "Red/White/Purple",
@@ -168,7 +566,36 @@
         "brand": "Storm",
         "name": "Mix",
         "description": "™\nMIX\nCOVERSTOCK: U1S™ Urethane\nWEIGHTBLOCK: Traditional\n3-Piece Core\nFACTORY FINISH: 3500-grit Polished\nFRAGRANCE: N/A\nWEIGHTS: 6, 8, 10-16",
-        "specifications": "RG DIFF\n16 lb 2.68 .006\n15 lb 2.69 .006\n14 lb 2.69 .006\n13 lb 2.71 .005\n12 lb 2.72 .005\n11 lb 2.72 .005\n10 lb 2.72 .005",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.68,
+                "differntial": 0.006
+            },
+            "15 lb": {
+                "rg": 2.69,
+                "differntial": 0.006
+            },
+            "14 lb": {
+                "rg": 2.69,
+                "differntial": 0.006
+            },
+            "13 lb": {
+                "rg": 2.71,
+                "differntial": 0.005
+            },
+            "12 lb": {
+                "rg": 2.72,
+                "differntial": 0.005
+            },
+            "11 lb": {
+                "rg": 2.72,
+                "differntial": 0.005
+            },
+            "10 lb": {
+                "rg": 2.72,
+                "differntial": 0.005
+            }
+        },
         "variants": [
             {
                 "name": "Red/White/Navy",
@@ -201,7 +628,32 @@
         "brand": "Storm",
         "name": "Ice Storm",
         "description": "™\nICE STORM\nWEIGHTBLOCK: Traditional 3-Piece Core\nFACTORY FINISH: 3500-grit Polished\nFRAGRANCE: N/A\nWEIGHTS: 10, 12-16",
-        "specifications": "RG DIFF\n16 lb 2.68 .006\n15 lb 2.69 .006\n14 lb 2.69 .006\n13 lb 2.71 .005\n12 lb 2.72 .005\n10 lb 2.72 .005",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.68,
+                "differntial": 0.006
+            },
+            "15 lb": {
+                "rg": 2.69,
+                "differntial": 0.006
+            },
+            "14 lb": {
+                "rg": 2.69,
+                "differntial": 0.006
+            },
+            "13 lb": {
+                "rg": 2.71,
+                "differntial": 0.005
+            },
+            "12 lb": {
+                "rg": 2.72,
+                "differntial": 0.005
+            },
+            "10 lb": {
+                "rg": 2.72,
+                "differntial": 0.005
+            }
+        },
         "variants": [
             {
                 "name": "Ocean Blue/White",
