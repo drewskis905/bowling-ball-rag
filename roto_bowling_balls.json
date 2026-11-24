@@ -1,0 +1,279 @@
+[
+    {
+        "brand": "Roto Grip",
+        "name": "RST Hyperdrive",
+        "description": "RST HYPERDRIVE\nCOLOR: Mango/Magenta/Royal\nCORE: RST™ + A.I. Core Technology\nCOVER: MicroTrax™ Solid Reactive\nBOX FINISH: 2000-grit Abralon®\nBUILT FOR: Medium/Heavy - Heavy Oil\nFLARE POTENTIAL: High\nAVAILABLE WEIGHTS: 16 – 12 Lbs.\nSKU: RYV",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.51,
+                "differential": 0.051,
+                "psa": 0.016
+            },
+            "15 lb": {
+                "rg": 2.52,
+                "differential": 0.055,
+                "psa": 0.017
+            },
+            "14 lb": {
+                "rg": 2.54,
+                "differential": 0.055,
+                "psa": 0.017
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differential": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differential": 0.031,
+                "psa": 0.009
+            }
+        },
+        "variants": [],
+        "source_page": 52
+    },
+    {
+        "brand": "Roto Grip",
+        "name": "Attention Star S2",
+        "description": "ATTENTION STAR S2\nCOLOR: Berry/Silver/Black Aqua\nCORE: Momentous™ AV + A.I. Core\nTechnology\nCOVER: eTrax™ PLUS Hybrid Reactive\nBOX FINISH: 2000-grit Abralon®\nBUILT FOR: Medium - Medium/Heavy Oil\nFLARE POTENTIAL: High\nAVAILABLE WEIGHTS: 16 – 12 Lbs.\nSKU: RZW",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.48,
+                "differential": 0.052,
+                "psa": 0.017
+            },
+            "15 lb": {
+                "rg": 2.48,
+                "differential": 0.049,
+                "psa": 0.017
+            },
+            "14 lb": {
+                "rg": 2.53,
+                "differential": 0.046,
+                "psa": 0.014
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differential": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differential": 0.031,
+                "psa": 0.009
+            }
+        },
+        "variants": [],
+        "source_page": 52
+    },
+    {
+        "brand": "Roto Grip",
+        "name": "Attention Star",
+        "description": "ATTENTION STAR\nCOLOR: Berry/Silver/Iron\nCORE: Momentous™ AV + A.I. Core\nTechnology\nCOVER: eTrax™ PLUS Pearl Reactive\nBOX FINISH: Reacta Gloss™\nBUILT FOR: Medium Oil\nFLARE POTENTIAL: High\nAVAILABLE WEIGHTS: 16 – 12 Lbs.\nSKU: RZS",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.48,
+                "differential": 0.052,
+                "psa": 0.017
+            },
+            "15 lb": {
+                "rg": 2.48,
+                "differential": 0.049,
+                "psa": 0.017
+            },
+            "14 lb": {
+                "rg": 2.53,
+                "differential": 0.046,
+                "psa": 0.014
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differential": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differential": 0.031,
+                "psa": 0.009
+            }
+        },
+        "variants": [],
+        "source_page": 52
+    },
+    {
+        "brand": "Roto Grip",
+        "name": "Gremlin",
+        "description": "GREMLIN\nCOLOR: Plum/Raisin/Tanzanite\nCORE: Rondure™ MaxD Core\nCOVER: V-R1™ Pearl Reactive\nBOX FINISH: Power Edge™\nBUILT FOR: Medium - Medium/Heavy Oil\nFLARE POTENTIAL: High\nAVAILABLE WEIGHTS: 16 – 12 Lbs.\nSKU: RGX",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.5,
+                "differential": 0.056,
+                "psa": 0.011
+            },
+            "15 lb": {
+                "rg": 2.5,
+                "differential": 0.058,
+                "psa": 0.01
+            },
+            "14 lb": {
+                "rg": 2.54,
+                "differential": 0.058,
+                "psa": 0.008
+            },
+            "13 lb": {
+                "rg": 2.57,
+                "differential": 0.032,
+                "psa": 0.01
+            },
+            "12 lb": {
+                "rg": 2.59,
+                "differential": 0.029,
+                "psa": 0.008
+            }
+        },
+        "variants": [],
+        "source_page": 55
+    },
+    {
+        "brand": "Roto Grip",
+        "name": "Rockstar",
+        "description": "ROCKSTAR\nCOLOR: Crimson/Jet/Maroon\nCORE: Rocker™ + A.I. Core Technology\nCOVER: NanoStar™ Solid Reactive\nBOX FINISH: 2000-Grit Abralon®\nBUILT FOR: Medium - Heavy Oil\nFLARE POTENTIAL: High\nAVAILABLE WEIGHTS: 16 – 12 Lbs.\nSKU: RKS",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.48,
+                "differential": 0.054
+            },
+            "15 lb": {
+                "rg": 2.48,
+                "differential": 0.05
+            },
+            "14 lb": {
+                "rg": 2.5,
+                "differential": 0.046
+            },
+            "13 lb": {
+                "rg": 2.58,
+                "differential": 0.047
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differential": 0.037
+            }
+        },
+        "variants": [],
+        "source_page": 55
+    },
+    {
+        "brand": "Roto Grip",
+        "name": "Ultimate Wrecker",
+        "description": "ULTIMATE WRECKER\nCOLOR: Cherry/Old Gold/Wine\nCORE: Wrecker™ + A.I. Core\nTechnology\nCOVER: PURE-Response™ Hybrid Reactive\nBOX FINISH: Power Edge™\nBUILT FOR: Medium Oil\nFLARE POTENTIAL: Medium-High\nAVAILABLE WEIGHTS: 16 – 10 Lbs.\nSKU: RUW",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.55,
+                "differential": 0.048
+            },
+            "15 lb": {
+                "rg": 2.54,
+                "differential": 0.045
+            },
+            "14 lb": {
+                "rg": 2.59,
+                "differential": 0.046
+            },
+            "13 lb": {
+                "rg": 2.58,
+                "differential": 0.047
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differential": 0.037
+            },
+            "11 lb": {
+                "rg": 2.73,
+                "differential": 0.012
+            },
+            "10 lb": {
+                "rg": 2.77,
+                "differential": 0.015
+            }
+        },
+        "variants": [],
+        "source_page": 56
+    },
+    {
+        "brand": "Roto Grip",
+        "name": "Hustle",
+        "description": "HUSTLE\nCORE: Hustle™ Core\nBUILT FOR: Light - Medium Oil\nFLARE POTENTIAL: Low - Medium\nAVAILABLE WEIGHTS: 16 – 10 Lbs.",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.53,
+                "differential": 0.03
+            },
+            "15 lb": {
+                "rg": 2.53,
+                "differential": 0.03
+            },
+            "14 lb": {
+                "rg": 2.55,
+                "differential": 0.03
+            },
+            "13 lb": {
+                "rg": 2.63,
+                "differential": 0.009
+            },
+            "12 lb": {
+                "rg": 2.65,
+                "differential": 0.011
+            },
+            "11 lb": {
+                "rg": 2.73,
+                "differential": 0.012
+            },
+            "10 lb": {
+                "rg": 2.77,
+                "differential": 0.015
+            }
+        },
+        "variants": [
+            {
+                "name": "X-Ray",
+                "description": "X-RAY\nCOLOR: Slate/Black\nCOVER: VTC™ Solid Reactive\nBOX FINISH: 4000-Grit Abralon®\nSKU: RQX"
+            },
+            {
+                "name": "Earth",
+                "description": "EARTH\nCOLOR: Sea/Greenery/Dirt\nCOVER: VTC™ Solid Reactive\nBOX FINISH: 2000-grit Abralon®\nSKU: RQJ"
+            },
+            {
+                "name": "Glow",
+                "description": "GLOW\nCOLOR: Mint/Fuchsia/Lemon\nCOVER: VTC™ Pearl Reactive\nBOX FINISH: Power Edge™\nSKU: RWQ"
+            },
+            {
+                "name": "M+M",
+                "description": "M+M\nCOLOR: Magenta/Midnight\nCOVER: VTC™ Pearl Reactive\nBOX FINISH: Reacta Gloss®\nSKU: RQA"
+            }
+        ],
+        "source_page": 57
+    },
+    {
+        "brand": "Roto Grip",
+        "name": "RG Jester Clear Polyester",
+        "description": "RG JESTER CLEAR POLYESTER\nCOLOR: Bichrome - Black/Red\nCORE: 3-Piece Core\nCOVER: Clear Polyester\nBOX FINISH: 3500-Grit Polished\nBUILT FOR: Light Oil - (Spares)\nFLARE POTENTIAL: Low\nAVAILABLE WEIGHTS: 16 – 14 Lbs.\nSKU: RJC",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.69,
+                "differential": 0.006
+            },
+            "15 lb": {
+                "rg": 2.69,
+                "differential": 0.006
+            },
+            "14 lb": {
+                "rg": 2.68,
+                "differential": 0.006
+            }
+        },
+        "variants": [],
+        "source_page": 57
+    }
+]
