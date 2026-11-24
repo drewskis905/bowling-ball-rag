@@ -6,27 +6,27 @@
         "specifications": {
             "16 lb": {
                 "rg": 2.47,
-                "differntial": 0.054,
+                "differential": 0.054,
                 "psa": 0.016
             },
             "15 lb": {
                 "rg": 2.48,
-                "differntial": 0.054,
+                "differential": 0.054,
                 "psa": 0.018
             },
             "14 lb": {
                 "rg": 2.49,
-                "differntial": 0.053,
+                "differential": 0.053,
                 "psa": 0.017
             },
             "13 lb": {
                 "rg": 2.56,
-                "differntial": 0.034,
+                "differential": 0.034,
                 "psa": 0.011
             },
             "12 lb": {
                 "rg": 2.58,
-                "differntial": 0.031,
+                "differential": 0.031,
                 "psa": 0.009
             }
         },
@@ -40,27 +40,27 @@
         "specifications": {
             "16 lb": {
                 "rg": 2.47,
-                "differntial": 0.053,
+                "differential": 0.053,
                 "psa": 0.013
             },
             "15 lb": {
                 "rg": 2.47,
-                "differntial": 0.055,
+                "differential": 0.055,
                 "psa": 0.014
             },
             "14 lb": {
                 "rg": 2.49,
-                "differntial": 0.053,
+                "differential": 0.053,
                 "psa": 0.01
             },
             "13 lb": {
                 "rg": 2.56,
-                "differntial": 0.034,
+                "differential": 0.034,
                 "psa": 0.011
             },
             "12 lb": {
                 "rg": 2.58,
-                "differntial": 0.031,
+                "differential": 0.031,
                 "psa": 0.009
             }
         },
@@ -74,27 +74,27 @@
         "specifications": {
             "16 lb": {
                 "rg": 2.47,
-                "differntial": 0.035,
+                "differential": 0.035,
                 "psa": 0.013
             },
             "15 lb": {
                 "rg": 2.47,
-                "differntial": 0.035,
+                "differential": 0.035,
                 "psa": 0.014
             },
             "14 lb": {
                 "rg": 2.51,
-                "differntial": 0.036,
+                "differential": 0.036,
                 "psa": 0.01
             },
             "13 lb": {
                 "rg": 2.56,
-                "differntial": 0.034,
+                "differential": 0.034,
                 "psa": 0.011
             },
             "12 lb": {
                 "rg": 2.58,
-                "differntial": 0.031,
+                "differential": 0.031,
                 "psa": 0.009
             }
         },
@@ -108,27 +108,27 @@
         "specifications": {
             "16 lb": {
                 "rg": 2.47,
-                "differntial": 0.035,
+                "differential": 0.035,
                 "psa": 0.013
             },
             "15 lb": {
                 "rg": 2.47,
-                "differntial": 0.035,
+                "differential": 0.035,
                 "psa": 0.014
             },
             "14 lb": {
                 "rg": 2.51,
-                "differntial": 0.036,
+                "differential": 0.036,
                 "psa": 0.01
             },
             "13 lb": {
                 "rg": 2.56,
-                "differntial": 0.034,
+                "differential": 0.034,
                 "psa": 0.011
             },
             "12 lb": {
                 "rg": 2.58,
-                "differntial": 0.031,
+                "differential": 0.031,
                 "psa": 0.009
             }
         },
@@ -142,23 +142,23 @@
         "specifications": {
             "16 lb": {
                 "rg": 2.58,
-                "differntial": 0.028
+                "differential": 0.028
             },
             "15 lb": {
                 "rg": 2.59,
-                "differntial": 0.027
+                "differential": 0.027
             },
             "14 lb": {
                 "rg": 2.6,
-                "differntial": 0.026
+                "differential": 0.026
             },
             "13 lb": {
                 "rg": 2.62,
-                "differntial": 0.011
+                "differential": 0.011
             },
             "12 lb": {
                 "rg": 2.64,
-                "differntial": 0.013
+                "differential": 0.013
             }
         },
         "variants": [],
@@ -171,27 +171,27 @@
         "specifications": {
             "16 lb": {
                 "rg": 2.47,
-                "differntial": 0.056,
+                "differential": 0.056,
                 "psa": 0.018
             },
             "15 lb": {
                 "rg": 2.47,
-                "differntial": 0.055,
+                "differential": 0.055,
                 "psa": 0.018
             },
             "14 lb": {
                 "rg": 2.52,
-                "differntial": 0.054,
+                "differential": 0.054,
                 "psa": 0.016
             },
             "13 lb": {
                 "rg": 2.56,
-                "differntial": 0.034,
+                "differential": 0.034,
                 "psa": 0.011
             },
             "12 lb": {
                 "rg": 2.58,
-                "differntial": 0.031,
+                "differential": 0.031,
                 "psa": 0.009
             }
         },
@@ -205,23 +205,23 @@
         "specifications": {
             "16 lb": {
                 "rg": 2.47,
-                "differntial": 0.053
+                "differential": 0.053
             },
             "15 lb": {
                 "rg": 2.47,
-                "differntial": 0.053
+                "differential": 0.053
             },
             "14 lb": {
                 "rg": 2.52,
-                "differntial": 0.052
+                "differential": 0.052
             },
             "13 lb": {
                 "rg": 2.58,
-                "differntial": 0.047
+                "differential": 0.047
             },
             "12 lb": {
                 "rg": 2.64,
-                "differntial": 0.037
+                "differential": 0.037
             }
         },
         "variants": [],
@@ -234,23 +234,23 @@
         "specifications": {
             "16 lb": {
                 "rg": 2.48,
-                "differntial": 0.051
+                "differential": 0.051
             },
             "15 lb": {
                 "rg": 2.48,
-                "differntial": 0.051
+                "differential": 0.051
             },
             "14 lb": {
                 "rg": 2.53,
-                "differntial": 0.05
+                "differential": 0.05
             },
             "13 lb": {
                 "rg": 2.59,
-                "differntial": 0.045
+                "differential": 0.045
             },
             "12 lb": {
                 "rg": 2.65,
-                "differntial": 0.035
+                "differential": 0.035
             }
         },
         "variants": [],
@@ -263,23 +263,23 @@
         "specifications": {
             "16 lb": {
                 "rg": 2.48,
-                "differntial": 0.037
+                "differential": 0.037
             },
             "15 lb": {
                 "rg": 2.48,
-                "differntial": 0.031
+                "differential": 0.031
             },
             "14 lb": {
                 "rg": 2.53,
-                "differntial": 0.036
+                "differential": 0.036
             },
             "13 lb": {
                 "rg": 2.58,
-                "differntial": 0.047
+                "differential": 0.047
             },
             "12 lb": {
                 "rg": 2.64,
-                "differntial": 0.037
+                "differential": 0.037
             }
         },
         "variants": [],
@@ -292,23 +292,23 @@
         "specifications": {
             "16 lb": {
                 "rg": 2.49,
-                "differntial": 0.035
+                "differential": 0.035
             },
             "15 lb": {
                 "rg": 2.49,
-                "differntial": 0.029
+                "differential": 0.029
             },
             "14 lb": {
                 "rg": 2.54,
-                "differntial": 0.034
+                "differential": 0.034
             },
             "13 lb": {
                 "rg": 2.59,
-                "differntial": 0.045
+                "differential": 0.045
             },
             "12 lb": {
                 "rg": 2.65,
-                "differntial": 0.035
+                "differential": 0.035
             }
         },
         "variants": [],
@@ -321,23 +321,23 @@
         "specifications": {
             "16 lb": {
                 "rg": 2.49,
-                "differntial": 0.035
+                "differential": 0.035
             },
             "15 lb": {
                 "rg": 2.49,
-                "differntial": 0.029
+                "differential": 0.029
             },
             "14 lb": {
                 "rg": 2.54,
-                "differntial": 0.034
+                "differential": 0.034
             },
             "13 lb": {
                 "rg": 2.59,
-                "differntial": 0.045
+                "differential": 0.045
             },
             "12 lb": {
                 "rg": 2.65,
-                "differntial": 0.035
+                "differential": 0.035
             }
         },
         "variants": [],
@@ -350,23 +350,23 @@
         "specifications": {
             "16 lb": {
                 "rg": 2.55,
-                "differntial": 0.045
+                "differential": 0.045
             },
             "15 lb": {
                 "rg": 2.55,
-                "differntial": 0.045
+                "differential": 0.045
             },
             "14 lb": {
                 "rg": 2.55,
-                "differntial": 0.045
+                "differential": 0.045
             },
             "13 lb": {
                 "rg": 2.58,
-                "differntial": 0.047
+                "differential": 0.047
             },
             "12 lb": {
                 "rg": 2.64,
-                "differntial": 0.037
+                "differential": 0.037
             }
         },
         "variants": [],
@@ -379,23 +379,23 @@
         "specifications": {
             "16 lb": {
                 "rg": 2.52,
-                "differntial": 0.058
+                "differential": 0.058
             },
             "15 lb": {
                 "rg": 2.57,
-                "differntial": 0.046
+                "differential": 0.046
             },
             "14 lb": {
                 "rg": 2.58,
-                "differntial": 0.037
+                "differential": 0.037
             },
             "13 lb": {
                 "rg": 2.59,
-                "differntial": 0.045
+                "differential": 0.045
             },
             "12 lb": {
                 "rg": 2.65,
-                "differntial": 0.035
+                "differential": 0.035
             }
         },
         "variants": [],
@@ -408,23 +408,23 @@
         "specifications": {
             "16 lb": {
                 "rg": 2.56,
-                "differntial": 0.023
+                "differential": 0.023
             },
             "15 lb": {
                 "rg": 2.57,
-                "differntial": 0.022
+                "differential": 0.022
             },
             "14 lb": {
                 "rg": 2.59,
-                "differntial": 0.022
+                "differential": 0.022
             },
             "13 lb": {
                 "rg": 2.61,
-                "differntial": 0.021
+                "differential": 0.021
             },
             "12 lb": {
                 "rg": 2.63,
-                "differntial": 0.021
+                "differential": 0.021
             }
         },
         "variants": [],
@@ -437,23 +437,23 @@
         "specifications": {
             "16 lb": {
                 "rg": 2.52,
-                "differntial": 0.058
+                "differential": 0.058
             },
             "15 lb": {
                 "rg": 2.57,
-                "differntial": 0.046
+                "differential": 0.046
             },
             "14 lb": {
                 "rg": 2.58,
-                "differntial": 0.037
+                "differential": 0.037
             },
             "13 lb": {
                 "rg": 2.59,
-                "differntial": 0.045
+                "differential": 0.045
             },
             "12 lb": {
                 "rg": 2.65,
-                "differntial": 0.035
+                "differential": 0.035
             }
         },
         "variants": [],
@@ -466,31 +466,31 @@
         "specifications": {
             "16 lb": {
                 "rg": 2.53,
-                "differntial": 0.042
+                "differential": 0.042
             },
             "15 lb": {
                 "rg": 2.53,
-                "differntial": 0.042
+                "differential": 0.042
             },
             "14 lb": {
                 "rg": 2.53,
-                "differntial": 0.039
+                "differential": 0.039
             },
             "13 lb": {
                 "rg": 2.58,
-                "differntial": 0.047
+                "differential": 0.047
             },
             "12 lb": {
                 "rg": 2.64,
-                "differntial": 0.037
+                "differential": 0.037
             },
             "11 lb": {
                 "rg": 2.73,
-                "differntial": 0.012
+                "differential": 0.012
             },
             "10 lb": {
                 "rg": 2.77,
-                "differntial": 0.015
+                "differential": 0.015
             }
         },
         "variants": [],
@@ -503,31 +503,31 @@
         "specifications": {
             "16 lb": {
                 "rg": 2.57,
-                "differntial": 0.025
+                "differential": 0.025
             },
             "15 lb": {
                 "rg": 2.58,
-                "differntial": 0.024
+                "differential": 0.024
             },
             "14 lb": {
                 "rg": 2.6,
-                "differntial": 0.025
+                "differential": 0.025
             },
             "13 lb": {
                 "rg": 2.62,
-                "differntial": 0.021
+                "differential": 0.021
             },
             "12 lb": {
                 "rg": 2.64,
-                "differntial": 0.02
+                "differential": 0.02
             },
             "11 lb": {
                 "rg": 2.76,
-                "differntial": 0.002
+                "differential": 0.002
             },
             "10 lb": {
                 "rg": 2.8,
-                "differntial": 0.002
+                "differential": 0.002
             }
         },
         "variants": [
@@ -569,31 +569,31 @@
         "specifications": {
             "16 lb": {
                 "rg": 2.68,
-                "differntial": 0.006
+                "differential": 0.006
             },
             "15 lb": {
                 "rg": 2.69,
-                "differntial": 0.006
+                "differential": 0.006
             },
             "14 lb": {
                 "rg": 2.69,
-                "differntial": 0.006
+                "differential": 0.006
             },
             "13 lb": {
                 "rg": 2.71,
-                "differntial": 0.005
+                "differential": 0.005
             },
             "12 lb": {
                 "rg": 2.72,
-                "differntial": 0.005
+                "differential": 0.005
             },
             "11 lb": {
                 "rg": 2.72,
-                "differntial": 0.005
+                "differential": 0.005
             },
             "10 lb": {
                 "rg": 2.72,
-                "differntial": 0.005
+                "differential": 0.005
             }
         },
         "variants": [
@@ -631,27 +631,27 @@
         "specifications": {
             "16 lb": {
                 "rg": 2.68,
-                "differntial": 0.006
+                "differential": 0.006
             },
             "15 lb": {
                 "rg": 2.69,
-                "differntial": 0.006
+                "differential": 0.006
             },
             "14 lb": {
                 "rg": 2.69,
-                "differntial": 0.006
+                "differential": 0.006
             },
             "13 lb": {
                 "rg": 2.71,
-                "differntial": 0.005
+                "differential": 0.005
             },
             "12 lb": {
                 "rg": 2.72,
-                "differntial": 0.005
+                "differential": 0.005
             },
             "10 lb": {
                 "rg": 2.72,
-                "differntial": 0.005
+                "differential": 0.005
             }
         },
         "variants": [
