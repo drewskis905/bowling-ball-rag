@@ -27,19 +27,23 @@ def bowling_ball_to_text(ball):
     lines.append(f"Source: 2025 SPI Catalog, page {ball['source_page']}")
     return "\n".join(lines)
 
-# Test the function above with one bowling bal
-with open("master_bowling_balls.json", "r", encoding="utf-8") as file:
-    bowling_balls = json.load(file)
 
-# convert every bowling ball dictionary into a text document
-documents = []
-for ball in bowling_balls:
-    document = bowling_ball_to_text(ball)
-    documents.append(document)
+# Only run this code when executing document_preparation.py directly
+if __name__ == "__main__":
 
-# Print the result
-print(f"Successfully prepared {len(documents)} documents!")
+    # Test the function above with one bowling bal
+    with open("master_bowling_balls.json", "r", encoding="utf-8") as file:
+        bowling_balls = json.load(file)
 
-# Print the first document for verification
-print("\nFirst document:\n")
-print(documents[0])
+    # convert every bowling ball dictionary into a text document
+    documents = []
+    for ball in bowling_balls:
+        document = bowling_ball_to_text(ball)
+        documents.append(document)
+
+    # Print the result
+    print(f"Successfully prepared {len(documents)} documents!")
+
+    # Print the first document for verification
+    print("\nFirst document:\n")
+    print(documents[0])
