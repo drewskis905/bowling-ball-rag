@@ -31,11 +31,15 @@ def bowling_ball_to_text(ball):
 with open("master_bowling_balls.json", "r", encoding="utf-8") as file:
     bowling_balls = json.load(file)
 
-# Select the first bowling ball (Equinox)
-ball = bowling_balls[0]
-
-# Convert the dictionary into text
-document = bowling_ball_to_text(ball)
+# convert every bowling ball dictionary into a text document
+documents = []
+for ball in bowling_balls:
+    document = bowling_ball_to_text(ball)
+    documents.append(document)
 
 # Print the result
-print(document)
+print(f"Successfully prepared {len(documents)} documents!")
+
+# Print the first document for verification
+print("\nFirst document:\n")
+print(documents[0])
