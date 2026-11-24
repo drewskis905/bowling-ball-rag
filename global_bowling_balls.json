@@ -1,0 +1,178 @@
+[
+    {
+        "brand": "900 Global",
+        "name": "Origin EX",
+        "description": "ORIGIN EX\nCOVER: RB 89™ SOLID REACTIVE\nCORE: ELLIPSE™ A.I. CORE\nFINISH: 2000-GRIT ABRALON®\nCOLOR: Orange/Red/Plum\nSKU: GOE",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.49,
+                "differential": 0.05,
+                "psa": 0.02
+            },
+            "15 lb": {
+                "rg": 2.48,
+                "differential": 0.05,
+                "psa": 0.02
+            },
+            "14 lb": {
+                "rg": 2.49,
+                "differential": 0.05,
+                "psa": 0.02
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differential": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differential": 0.031,
+                "psa": 0.009
+            }
+        },
+        "variants": [],
+        "source_page": 67
+    },
+    {
+        "brand": "900 Global",
+        "name": "Origin",
+        "description": "ORIGIN\nCOVER: RB 93™ HYBRID REACTIVE\nCORE: ELLIPSE™ A.I. CORE\nFINISH: POWER EDGE™\nCOLOR: SAPPHIRE/SKY/PURPLE\nSKU: GOI",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.47,
+                "differential": 0.05,
+                "psa": 0.02
+            },
+            "15 lb": {
+                "rg": 2.48,
+                "differential": 0.05,
+                "psa": 0.02
+            },
+            "14 lb": {
+                "rg": 2.49,
+                "differential": 0.05,
+                "psa": 0.02
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differential": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differential": 0.031,
+                "psa": 0.009
+            }
+        },
+        "variants": [],
+        "source_page": 67
+    },
+    {
+        "brand": "900 Global",
+        "name": "Cove",
+        "description": "COVE\nCOVER: RB 85™ HYBRID REACTIVE\nCORE: MAGNA™ A.I. CORE\nFINISH: 4000-GRIT ABRALON®\nCOLOR: BLUE/SAND/TEAL\nSKU: GVC",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.48,
+                "differential": 0.043
+            },
+            "15 lb": {
+                "rg": 2.49,
+                "differential": 0.044
+            },
+            "14 lb": {
+                "rg": 2.5,
+                "differential": 0.043
+            },
+            "13 lb": {
+                "rg": 2.58,
+                "differential": 0.047
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differential": 0.037
+            }
+        },
+        "variants": [],
+        "source_page": 68
+    },
+    {
+        "brand": "900 Global",
+        "name": "Ember",
+        "description": "EMBER\nCOVER: RB 82™ PEARL REACTIVE\nCORE: MAGNA™ A.I. CORE\nFINISH: POWER EDGE™\nCOLOR: RED/ORANGE/CHARCOAL\nSKU: GMR",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.48,
+                "differential": 0.043
+            },
+            "15 lb": {
+                "rg": 2.49,
+                "differential": 0.044
+            },
+            "14 lb": {
+                "rg": 2.5,
+                "differential": 0.043
+            },
+            "13 lb": {
+                "rg": 2.58,
+                "differential": 0.047
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differential": 0.037
+            }
+        },
+        "variants": [],
+        "source_page": 68
+    },
+    {
+        "brand": "900 Global",
+        "name": "Zen 25",
+        "description": "ZEN 25\nCOVER: RB 83™ PEARL REACTIVE\nCORE: MEDITATE™\nSYMMETRIC A.I. CORE\nFINISH: POWER EDGE™\nCOLOR: RED/SILVER/BLACK\nSKU: GZT",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.47,
+                "differential": 0.053
+            },
+            "15 lb": {
+                "rg": 2.48,
+                "differential": 0.053
+            },
+            "14 lb": {
+                "rg": 2.49,
+                "differential": 0.053
+            },
+            "13 lb": {
+                "rg": 2.58,
+                "differential": 0.047
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differential": 0.037
+            }
+        },
+        "variants": [],
+        "source_page": 70
+    },
+    {
+        "brand": "900 Global",
+        "name": "Global Onyx Clear",
+        "description": "GLOBAL ONYX CLEAR\nCOVER: CLEAR POLYESTER\nCORE: 3- PIECE CORE\nFINISH: 3500-GRIT POLISHED\nCOLOR: ONYX BLACK\nSKU: GOX",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.68,
+                "differential": 0.006
+            },
+            "15 lb": {
+                "rg": 2.69,
+                "differential": 0.006
+            },
+            "14 lb": {
+                "rg": 2.69,
+                "differential": 0.006
+            }
+        },
+        "variants": [],
+        "source_page": 70
+    }
+]
