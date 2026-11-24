@@ -1,0 +1,1122 @@
+[
+    {
+        "brand": "Storm",
+        "name": "Equinox",
+        "description": "™\nEQUINOX\nCOVERSTOCK: A1S™ Pearl Reactive\nWEIGHTBLOCK: Solarion™ A.I. Core\nFACTORY FINISH: Power Edge™\nBALL COLOR: Goldenrod/Deep Violet/\nChromium\nFRAGRANCE: Blueberry Crumble\nSKU: VEQ",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.47,
+                "differential": 0.054,
+                "psa": 0.016
+            },
+            "15 lb": {
+                "rg": 2.48,
+                "differential": 0.054,
+                "psa": 0.018
+            },
+            "14 lb": {
+                "rg": 2.49,
+                "differential": 0.053,
+                "psa": 0.017
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differential": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differential": 0.031,
+                "psa": 0.009
+            }
+        },
+        "variants": [],
+        "source_page": 4
+    },
+    {
+        "brand": "Storm",
+        "name": "Ion Max",
+        "description": "™\nION MAX\nCOVERSTOCK: NRG™ Solid Reactive\nWEIGHTBLOCK: Element™ Max\nA.I. Core\nFACTORY FINISH: 2000-grit Abralon®\nBALL COLOR: Neon Pink/Indigo/ White\nFRAGRANCE: Strawberry Milkshake\nSKU: VIO",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.47,
+                "differential": 0.053,
+                "psa": 0.013
+            },
+            "15 lb": {
+                "rg": 2.47,
+                "differential": 0.055,
+                "psa": 0.014
+            },
+            "14 lb": {
+                "rg": 2.49,
+                "differential": 0.053,
+                "psa": 0.01
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differential": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differential": 0.031,
+                "psa": 0.009
+            }
+        },
+        "variants": [],
+        "source_page": 4
+    },
+    {
+        "brand": "Storm",
+        "name": "Ion Pro",
+        "description": "™\nION PRO\nCOVERSTOCK: TX-16™ Hybrid Reactive\nWEIGHTBLOCK: Element™ Tour\nA.I. Core\nFACTORY FINISH: 4000-grit Abralon®\nBALL COLOR: Navy/Carbon/Steel\nFRAGRANCE: Kiwi Tart\nSKU: VIP",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.47,
+                "differential": 0.035,
+                "psa": 0.013
+            },
+            "15 lb": {
+                "rg": 2.47,
+                "differential": 0.035,
+                "psa": 0.014
+            },
+            "14 lb": {
+                "rg": 2.51,
+                "differential": 0.036,
+                "psa": 0.01
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differential": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differential": 0.031,
+                "psa": 0.009
+            }
+        },
+        "variants": [],
+        "source_page": 4
+    },
+    {
+        "brand": "Storm",
+        "name": "Ion Pro Solid",
+        "description": "™\nION PRO SOLID\nCOVERSTOCK: TX-16™ Solid Reactive\nWEIGHTBLOCK: Element™ Tour A.I. Core\nFACTORY FINISH: Power Edge™\nBALL COLOR: Capri Blue\nFRAGRANCE: Blueberry Donut\nSKU: VIS",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.47,
+                "differential": 0.035,
+                "psa": 0.013
+            },
+            "15 lb": {
+                "rg": 2.47,
+                "differential": 0.035,
+                "psa": 0.014
+            },
+            "14 lb": {
+                "rg": 2.51,
+                "differential": 0.036,
+                "psa": 0.01
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differential": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differential": 0.031,
+                "psa": 0.009
+            }
+        },
+        "variants": [],
+        "source_page": 5
+    },
+    {
+        "brand": "Storm",
+        "name": "Level",
+        "description": "™\nLEVEL\nCOVERSTOCK: RPM™ Solid\nWEIGHTBLOCK: Equalizer™ A.I. Core\nFACTORY FINISH: 1000-grit Abralon®\nBALL COLOR: Black\nFRAGRANCE: Grapple\nSKU: VLE",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.58,
+                "differential": 0.028
+            },
+            "15 lb": {
+                "rg": 2.59,
+                "differential": 0.027
+            },
+            "14 lb": {
+                "rg": 2.6,
+                "differential": 0.026
+            },
+            "13 lb": {
+                "rg": 2.62,
+                "differential": 0.011
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differential": 0.013
+            }
+        },
+        "variants": [],
+        "source_page": 6
+    },
+    {
+        "brand": "Storm",
+        "name": "Physix Blackout",
+        "description": "PHYSIX BLACKOUT\nCOVERSTOCK: NeX™ Pearl Reactive\nWEIGHTBLOCK: Atomic™ A.I. Core\nFACTORY FINISH: 2000-grit Abralon®\nBALL COLOR: Blackout\nFRAGRANCE: Pineapple\nSKU: VYB",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.47,
+                "differential": 0.056,
+                "psa": 0.018
+            },
+            "15 lb": {
+                "rg": 2.47,
+                "differential": 0.055,
+                "psa": 0.018
+            },
+            "14 lb": {
+                "rg": 2.52,
+                "differential": 0.054,
+                "psa": 0.016
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differential": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differential": 0.031,
+                "psa": 0.009
+            }
+        },
+        "variants": [],
+        "source_page": 7
+    },
+    {
+        "brand": "Storm",
+        "name": "Phaze A.I.",
+        "description": "™\nPHAZE A.I.\nCOVERSTOCK: TX-16™ Pearl Reactive\nWEIGHTBLOCK: Velocity™ A.I. Core\nFACTORY FINISH: Power Edge™\nBALL COLOR: Ivory/Anchor/Onyx\nFRAGRANCE: Cherry Vanilla Cupcake\nSKU: VZI",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.47,
+                "differential": 0.053
+            },
+            "15 lb": {
+                "rg": 2.47,
+                "differential": 0.053
+            },
+            "14 lb": {
+                "rg": 2.52,
+                "differential": 0.052
+            },
+            "13 lb": {
+                "rg": 2.58,
+                "differential": 0.047
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differential": 0.037
+            }
+        },
+        "variants": [],
+        "source_page": 7
+    },
+    {
+        "brand": "Storm",
+        "name": "Phaze II",
+        "description": "™\nPHAZE II\nCOVERSTOCK: TX-16™ Solid Reactive\nWEIGHTBLOCK: Velocity™ Core\nFACTORY FINISH: 3000-grit Abralon®\nBALL COLOR: Red/Blue/Purple\nFRAGRANCE: Red Velvet Cake\nSKU: TZA",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.48,
+                "differential": 0.051
+            },
+            "15 lb": {
+                "rg": 2.48,
+                "differential": 0.051
+            },
+            "14 lb": {
+                "rg": 2.53,
+                "differential": 0.05
+            },
+            "13 lb": {
+                "rg": 2.59,
+                "differential": 0.045
+            },
+            "12 lb": {
+                "rg": 2.65,
+                "differential": 0.035
+            }
+        },
+        "variants": [],
+        "source_page": 7
+    },
+    {
+        "brand": "Storm",
+        "name": "!Q Tour A.I.",
+        "description": "™\n!Q TOUR A.I.\nCOVERSTOCK: R2S™ Hybrid Reactive\nWEIGHTBLOCK: C3™ A.I. Core\nFACTORY FINISH: Power Edge™\nBALL COLOR: Emerald/Black\nFRAGRANCE: Apple Cider Donut\nSKU: VQA",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.48,
+                "differential": 0.037
+            },
+            "15 lb": {
+                "rg": 2.48,
+                "differential": 0.031
+            },
+            "14 lb": {
+                "rg": 2.53,
+                "differential": 0.036
+            },
+            "13 lb": {
+                "rg": 2.58,
+                "differential": 0.047
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differential": 0.037
+            }
+        },
+        "variants": [],
+        "source_page": 8
+    },
+    {
+        "brand": "Storm",
+        "name": "!Q Tour 78/U",
+        "description": "™\n!Q TOUR 78/U\nCOVERSTOCK: Controll™ 78 Solid Urethane\nWEIGHTBLOCK: C3™ Centripetal Control Core\nFACTORY FINISH: 500-grit Abralon®\nBALL COLOR: Crimson\nFRAGRANCE: N/A\nSKU: VLL",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.49,
+                "differential": 0.035
+            },
+            "15 lb": {
+                "rg": 2.49,
+                "differential": 0.029
+            },
+            "14 lb": {
+                "rg": 2.54,
+                "differential": 0.034
+            },
+            "13 lb": {
+                "rg": 2.59,
+                "differential": 0.045
+            },
+            "12 lb": {
+                "rg": 2.65,
+                "differential": 0.035
+            }
+        },
+        "variants": [],
+        "source_page": 9
+    },
+    {
+        "brand": "Storm",
+        "name": "!Q Tour",
+        "description": "™\n!Q TOUR\nCOVERSTOCK: R2S™ Solid Reactive\nWEIGHTBLOCK: C3™ Centripetal Control Core\nFACTORY FINISH: 4000-grit Abralon®\nBALL COLOR: Midnight Blue\nFRAGRANCE: Apple Crisp\nSKU: TQT",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.49,
+                "differential": 0.035
+            },
+            "15 lb": {
+                "rg": 2.49,
+                "differential": 0.029
+            },
+            "14 lb": {
+                "rg": 2.54,
+                "differential": 0.034
+            },
+            "13 lb": {
+                "rg": 2.59,
+                "differential": 0.045
+            },
+            "12 lb": {
+                "rg": 2.65,
+                "differential": 0.035
+            }
+        },
+        "variants": [],
+        "source_page": 9
+    },
+    {
+        "brand": "Storm",
+        "name": "Road Warrior",
+        "description": "ROAD WARRIOR\nCOVERSTOCK: R2S™ DEEP Pearl\nWEIGHTBLOCK: Inverted Fe2™ A.I. Core\nFACTORY FINISH: Power Edge™\nBALL COLOR: Sapphire/Steel\nFRAGRANCE: Peppermint Patty\nSKU: VWR",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.55,
+                "differential": 0.045
+            },
+            "15 lb": {
+                "rg": 2.55,
+                "differential": 0.045
+            },
+            "14 lb": {
+                "rg": 2.55,
+                "differential": 0.045
+            },
+            "13 lb": {
+                "rg": 2.58,
+                "differential": 0.047
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differential": 0.037
+            }
+        },
+        "variants": [],
+        "source_page": 10
+    },
+    {
+        "brand": "Storm",
+        "name": "Hy-Road",
+        "description": "™\nHY-ROAD\nCOVERSTOCK: R2S™ Hybrid Reactive\nWEIGHTBLOCK: Inverted Fe2™\nTechnology\nFACTORY FINISH: Reacta Gloss™\nBALL COLOR: Black/Ultramarine Blue\nFRAGRANCE: Combination Berry\nSKU: TTY",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.52,
+                "differential": 0.058
+            },
+            "15 lb": {
+                "rg": 2.57,
+                "differential": 0.046
+            },
+            "14 lb": {
+                "rg": 2.58,
+                "differential": 0.037
+            },
+            "13 lb": {
+                "rg": 2.59,
+                "differential": 0.045
+            },
+            "12 lb": {
+                "rg": 2.65,
+                "differential": 0.035
+            }
+        },
+        "variants": [],
+        "source_page": 10
+    },
+    {
+        "brand": "Storm",
+        "name": "Pitch Black",
+        "description": "PITCH BLACK\nCOVERSTOCK: Controll™ Solid Urethane\nWEIGHTBLOCK: Capacitor™ Core\nFACTORY FINISH: 1000-grit Abralon®\nBALL COLOR: Pitch Black\nFRAGRANCE: N/A\nSKU: TUB",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.56,
+                "differential": 0.023
+            },
+            "15 lb": {
+                "rg": 2.57,
+                "differential": 0.022
+            },
+            "14 lb": {
+                "rg": 2.59,
+                "differential": 0.022
+            },
+            "13 lb": {
+                "rg": 2.61,
+                "differential": 0.021
+            },
+            "12 lb": {
+                "rg": 2.63,
+                "differential": 0.021
+            }
+        },
+        "variants": [],
+        "source_page": 10
+    },
+    {
+        "brand": "Storm",
+        "name": "Hy-Road 40",
+        "description": "™\nHY-ROAD 40\nCOVERSTOCK: A1S™ Pearl Reactive\nWEIGHTBLOCK: Inverted Fe2™ Technology\nFACTORY FINISH: Power Edge™\nBALL COLOR: Teal\nFRAGRANCE: Pineapple Apple Crisp\nSKU: VHY",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.52,
+                "differential": 0.058
+            },
+            "15 lb": {
+                "rg": 2.57,
+                "differential": 0.046
+            },
+            "14 lb": {
+                "rg": 2.58,
+                "differential": 0.037
+            },
+            "13 lb": {
+                "rg": 2.59,
+                "differential": 0.045
+            },
+            "12 lb": {
+                "rg": 2.65,
+                "differential": 0.035
+            }
+        },
+        "variants": [],
+        "source_page": 11
+    },
+    {
+        "brand": "Storm",
+        "name": "Typhoon",
+        "description": "™\nTYPHOON\nCOVERSTOCK: Reactor™ Pearl Reactive\nWEIGHTBLOCK: Atmos™ A.I. Core\nFACTORY FINISH: Power Edge™\nBALL COLOR: Royal Purple/Steel\nFRAGRANCE: Grape Punch\nSKU: VTY",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.53,
+                "differential": 0.042
+            },
+            "15 lb": {
+                "rg": 2.53,
+                "differential": 0.042
+            },
+            "14 lb": {
+                "rg": 2.53,
+                "differential": 0.039
+            },
+            "13 lb": {
+                "rg": 2.58,
+                "differential": 0.047
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differential": 0.037
+            },
+            "11 lb": {
+                "rg": 2.73,
+                "differential": 0.012
+            },
+            "10 lb": {
+                "rg": 2.77,
+                "differential": 0.015
+            }
+        },
+        "variants": [],
+        "source_page": 12
+    },
+    {
+        "brand": "Storm",
+        "name": "Tropical Surge",
+        "description": "TROPICAL\n™\nSURGE\nWEIGHTBLOCK: Surge™ Core",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.57,
+                "differential": 0.025
+            },
+            "15 lb": {
+                "rg": 2.58,
+                "differential": 0.024
+            },
+            "14 lb": {
+                "rg": 2.6,
+                "differential": 0.025
+            },
+            "13 lb": {
+                "rg": 2.62,
+                "differential": 0.021
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differential": 0.02
+            },
+            "11 lb": {
+                "rg": 2.76,
+                "differential": 0.002
+            },
+            "10 lb": {
+                "rg": 2.8,
+                "differential": 0.002
+            }
+        },
+        "variants": [
+            {
+                "name": "Red/White/Purple",
+                "description": "RED/WHITE/PURPLE\nCOVERSTOCK: Reactor™ Pearl Reactive\nFACTORY FINISH: 1500-grit Polished ™\nFRAGRANCE: Red Hot Cinnamon\nSKU: VWP"
+            },
+            {
+                "name": "Purple/Silver",
+                "description": "PURPLE/SILVER\nCOVERSTOCK: Reactor™ Pearl Reactive\nFACTORY FINISH: 1500-grit Polished ™\nFRAGRANCE: Root Beer Float\nSKU: VVU"
+            },
+            {
+                "name": "Black/Blue/Pink",
+                "description": "BLACK/BLUE/PINK\nCOVERSTOCK: Reactor™ Solid Reactive\nFACTORY FINISH: 1500-grit Polished ™\nFRAGRANCE: Vanilla Cupcake\nSKU: VKK"
+            },
+            {
+                "name": "Emerald/Charcoal",
+                "description": "EMERALD/CHARCOAL\nCOVERSTOCK: Reactor™ Pearl Reactive\nFACTORY FINISH: 1500-grit Polished\nFRAGRANCE: Vanilla\nSKU: VEC"
+            },
+            {
+                "name": "Teal/Blue",
+                "description": "TEAL/BLUE\nCOVERSTOCK: Reactor™ Pearl Reactive\nFACTORY FINISH: 1500-grit Polished\nFRAGRANCE: Wild Leaf Mint\nSKU: TQZ"
+            },
+            {
+                "name": "Black/Cherry",
+                "description": "BLACK/CHERRY\nCOVERSTOCK: Reactor™ Hybrid Reactive\nFACTORY FINISH: 1500-grit Polished\nFRAGRANCE: Cherry\nSKU: TQY"
+            },
+            {
+                "name": "Pink/Purple",
+                "description": "PINK/PURPLE\nCOVERSTOCK: Reactor™ Pearl Reactive\nFACTORY FINISH: 1500-grit Polished\nFRAGRANCE: Birthday Cake\nSKU: TQI"
+            }
+        ],
+        "source_page": 13
+    },
+    {
+        "brand": "Storm",
+        "name": "Mix",
+        "description": "™\nMIX\nCOVERSTOCK: U1S™ Urethane\nWEIGHTBLOCK: Traditional\n3-Piece Core\nFACTORY FINISH: 3500-grit Polished\nFRAGRANCE: N/A\nWEIGHTS: 6, 8, 10-16",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.68,
+                "differential": 0.006
+            },
+            "15 lb": {
+                "rg": 2.69,
+                "differential": 0.006
+            },
+            "14 lb": {
+                "rg": 2.69,
+                "differential": 0.006
+            },
+            "13 lb": {
+                "rg": 2.71,
+                "differential": 0.005
+            },
+            "12 lb": {
+                "rg": 2.72,
+                "differential": 0.005
+            },
+            "11 lb": {
+                "rg": 2.72,
+                "differential": 0.005
+            },
+            "10 lb": {
+                "rg": 2.72,
+                "differential": 0.005
+            }
+        },
+        "variants": [
+            {
+                "name": "Red/White/Navy",
+                "description": "RED/WHITE/NAVY\nSKU: VRW"
+            },
+            {
+                "name": "Black/Purple/Pink",
+                "description": "BLACK/PURPLE/\nPINK\nSKU: VBP"
+            },
+            {
+                "name": "Purple/Blue/White",
+                "description": "PURPLE/BLUE/\nWHITE\nSKU: VXP"
+            },
+            {
+                "name": "Purple/Jade/Steel",
+                "description": "PURPLE/JADE/\nSTEEL\nSKU: VXJ"
+            },
+            {
+                "name": "Lime/Royal/Custard",
+                "description": "LIME/ROYAL/\nCUSTARD\nSKU: VYC"
+            },
+            {
+                "name": "Black/Silver",
+                "description": "BLACK/SILVER\nSKU: TXI"
+            }
+        ],
+        "source_page": 14
+    },
+    {
+        "brand": "Storm",
+        "name": "Ice Storm",
+        "description": "™\nICE STORM\nWEIGHTBLOCK: Traditional 3-Piece Core\nFACTORY FINISH: 3500-grit Polished\nFRAGRANCE: N/A\nWEIGHTS: 10, 12-16",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.68,
+                "differential": 0.006
+            },
+            "15 lb": {
+                "rg": 2.69,
+                "differential": 0.006
+            },
+            "14 lb": {
+                "rg": 2.69,
+                "differential": 0.006
+            },
+            "13 lb": {
+                "rg": 2.71,
+                "differential": 0.005
+            },
+            "12 lb": {
+                "rg": 2.72,
+                "differential": 0.005
+            },
+            "10 lb": {
+                "rg": 2.72,
+                "differential": 0.005
+            }
+        },
+        "variants": [
+            {
+                "name": "Ocean Blue/White",
+                "description": "OCEAN BLUE/WHITE\nCOVERSTOCK: Hybrid Polyester\nSKU: VOB"
+            },
+            {
+                "name": "Teal/Silver/Graphite",
+                "description": "TEAL/SILVER/GRAPHITE\nCOVERSTOCK: Pearl Polyester\nSKU: VVG"
+            }
+        ],
+        "source_page": 15
+    },
+    {
+        "brand": "Roto Grip",
+        "name": "RST Hyperdrive",
+        "description": "RST HYPERDRIVE\nCOLOR: Mango/Magenta/Royal\nCORE: RST™ + A.I. Core Technology\nCOVER: MicroTrax™ Solid Reactive\nBOX FINISH: 2000-grit Abralon®\nBUILT FOR: Medium/Heavy - Heavy Oil\nFLARE POTENTIAL: High\nAVAILABLE WEIGHTS: 16 – 12 Lbs.\nSKU: RYV",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.51,
+                "differential": 0.051,
+                "psa": 0.016
+            },
+            "15 lb": {
+                "rg": 2.52,
+                "differential": 0.055,
+                "psa": 0.017
+            },
+            "14 lb": {
+                "rg": 2.54,
+                "differential": 0.055,
+                "psa": 0.017
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differential": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differential": 0.031,
+                "psa": 0.009
+            }
+        },
+        "variants": [],
+        "source_page": 52
+    },
+    {
+        "brand": "Roto Grip",
+        "name": "Attention Star S2",
+        "description": "ATTENTION STAR S2\nCOLOR: Berry/Silver/Black Aqua\nCORE: Momentous™ AV + A.I. Core\nTechnology\nCOVER: eTrax™ PLUS Hybrid Reactive\nBOX FINISH: 2000-grit Abralon®\nBUILT FOR: Medium - Medium/Heavy Oil\nFLARE POTENTIAL: High\nAVAILABLE WEIGHTS: 16 – 12 Lbs.\nSKU: RZW",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.48,
+                "differential": 0.052,
+                "psa": 0.017
+            },
+            "15 lb": {
+                "rg": 2.48,
+                "differential": 0.049,
+                "psa": 0.017
+            },
+            "14 lb": {
+                "rg": 2.53,
+                "differential": 0.046,
+                "psa": 0.014
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differential": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differential": 0.031,
+                "psa": 0.009
+            }
+        },
+        "variants": [],
+        "source_page": 52
+    },
+    {
+        "brand": "Roto Grip",
+        "name": "Attention Star",
+        "description": "ATTENTION STAR\nCOLOR: Berry/Silver/Iron\nCORE: Momentous™ AV + A.I. Core\nTechnology\nCOVER: eTrax™ PLUS Pearl Reactive\nBOX FINISH: Reacta Gloss™\nBUILT FOR: Medium Oil\nFLARE POTENTIAL: High\nAVAILABLE WEIGHTS: 16 – 12 Lbs.\nSKU: RZS",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.48,
+                "differential": 0.052,
+                "psa": 0.017
+            },
+            "15 lb": {
+                "rg": 2.48,
+                "differential": 0.049,
+                "psa": 0.017
+            },
+            "14 lb": {
+                "rg": 2.53,
+                "differential": 0.046,
+                "psa": 0.014
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differential": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differential": 0.031,
+                "psa": 0.009
+            }
+        },
+        "variants": [],
+        "source_page": 52
+    },
+    {
+        "brand": "Roto Grip",
+        "name": "Gremlin",
+        "description": "GREMLIN\nCOLOR: Plum/Raisin/Tanzanite\nCORE: Rondure™ MaxD Core\nCOVER: V-R1™ Pearl Reactive\nBOX FINISH: Power Edge™\nBUILT FOR: Medium - Medium/Heavy Oil\nFLARE POTENTIAL: High\nAVAILABLE WEIGHTS: 16 – 12 Lbs.\nSKU: RGX",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.5,
+                "differential": 0.056,
+                "psa": 0.011
+            },
+            "15 lb": {
+                "rg": 2.5,
+                "differential": 0.058,
+                "psa": 0.01
+            },
+            "14 lb": {
+                "rg": 2.54,
+                "differential": 0.058,
+                "psa": 0.008
+            },
+            "13 lb": {
+                "rg": 2.57,
+                "differential": 0.032,
+                "psa": 0.01
+            },
+            "12 lb": {
+                "rg": 2.59,
+                "differential": 0.029,
+                "psa": 0.008
+            }
+        },
+        "variants": [],
+        "source_page": 55
+    },
+    {
+        "brand": "Roto Grip",
+        "name": "Rockstar",
+        "description": "ROCKSTAR\nCOLOR: Crimson/Jet/Maroon\nCORE: Rocker™ + A.I. Core Technology\nCOVER: NanoStar™ Solid Reactive\nBOX FINISH: 2000-Grit Abralon®\nBUILT FOR: Medium - Heavy Oil\nFLARE POTENTIAL: High\nAVAILABLE WEIGHTS: 16 – 12 Lbs.\nSKU: RKS",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.48,
+                "differential": 0.054
+            },
+            "15 lb": {
+                "rg": 2.48,
+                "differential": 0.05
+            },
+            "14 lb": {
+                "rg": 2.5,
+                "differential": 0.046
+            },
+            "13 lb": {
+                "rg": 2.58,
+                "differential": 0.047
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differential": 0.037
+            }
+        },
+        "variants": [],
+        "source_page": 55
+    },
+    {
+        "brand": "Roto Grip",
+        "name": "Ultimate Wrecker",
+        "description": "ULTIMATE WRECKER\nCOLOR: Cherry/Old Gold/Wine\nCORE: Wrecker™ + A.I. Core\nTechnology\nCOVER: PURE-Response™ Hybrid Reactive\nBOX FINISH: Power Edge™\nBUILT FOR: Medium Oil\nFLARE POTENTIAL: Medium-High\nAVAILABLE WEIGHTS: 16 – 10 Lbs.\nSKU: RUW",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.55,
+                "differential": 0.048
+            },
+            "15 lb": {
+                "rg": 2.54,
+                "differential": 0.045
+            },
+            "14 lb": {
+                "rg": 2.59,
+                "differential": 0.046
+            },
+            "13 lb": {
+                "rg": 2.58,
+                "differential": 0.047
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differential": 0.037
+            },
+            "11 lb": {
+                "rg": 2.73,
+                "differential": 0.012
+            },
+            "10 lb": {
+                "rg": 2.77,
+                "differential": 0.015
+            }
+        },
+        "variants": [],
+        "source_page": 56
+    },
+    {
+        "brand": "Roto Grip",
+        "name": "Hustle",
+        "description": "HUSTLE\nCORE: Hustle™ Core\nBUILT FOR: Light - Medium Oil\nFLARE POTENTIAL: Low - Medium\nAVAILABLE WEIGHTS: 16 – 10 Lbs.",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.53,
+                "differential": 0.03
+            },
+            "15 lb": {
+                "rg": 2.53,
+                "differential": 0.03
+            },
+            "14 lb": {
+                "rg": 2.55,
+                "differential": 0.03
+            },
+            "13 lb": {
+                "rg": 2.63,
+                "differential": 0.009
+            },
+            "12 lb": {
+                "rg": 2.65,
+                "differential": 0.011
+            },
+            "11 lb": {
+                "rg": 2.73,
+                "differential": 0.012
+            },
+            "10 lb": {
+                "rg": 2.77,
+                "differential": 0.015
+            }
+        },
+        "variants": [
+            {
+                "name": "X-Ray",
+                "description": "X-RAY\nCOLOR: Slate/Black\nCOVER: VTC™ Solid Reactive\nBOX FINISH: 4000-Grit Abralon®\nSKU: RQX"
+            },
+            {
+                "name": "Earth",
+                "description": "EARTH\nCOLOR: Sea/Greenery/Dirt\nCOVER: VTC™ Solid Reactive\nBOX FINISH: 2000-grit Abralon®\nSKU: RQJ"
+            },
+            {
+                "name": "Glow",
+                "description": "GLOW\nCOLOR: Mint/Fuchsia/Lemon\nCOVER: VTC™ Pearl Reactive\nBOX FINISH: Power Edge™\nSKU: RWQ"
+            },
+            {
+                "name": "M+M",
+                "description": "M+M\nCOLOR: Magenta/Midnight\nCOVER: VTC™ Pearl Reactive\nBOX FINISH: Reacta Gloss®\nSKU: RQA"
+            }
+        ],
+        "source_page": 57
+    },
+    {
+        "brand": "Roto Grip",
+        "name": "RG Jester Clear Polyester",
+        "description": "RG JESTER CLEAR POLYESTER\nCOLOR: Bichrome - Black/Red\nCORE: 3-Piece Core\nCOVER: Clear Polyester\nBOX FINISH: 3500-Grit Polished\nBUILT FOR: Light Oil - (Spares)\nFLARE POTENTIAL: Low\nAVAILABLE WEIGHTS: 16 – 14 Lbs.\nSKU: RJC",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.69,
+                "differential": 0.006
+            },
+            "15 lb": {
+                "rg": 2.69,
+                "differential": 0.006
+            },
+            "14 lb": {
+                "rg": 2.68,
+                "differential": 0.006
+            }
+        },
+        "variants": [],
+        "source_page": 57
+    },
+    {
+        "brand": "900 Global",
+        "name": "Origin EX",
+        "description": "ORIGIN EX\nCOVER: RB 89™ SOLID REACTIVE\nCORE: ELLIPSE™ A.I. CORE\nFINISH: 2000-GRIT ABRALON®\nCOLOR: Orange/Red/Plum\nSKU: GOE",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.49,
+                "differential": 0.05,
+                "psa": 0.02
+            },
+            "15 lb": {
+                "rg": 2.48,
+                "differential": 0.05,
+                "psa": 0.02
+            },
+            "14 lb": {
+                "rg": 2.49,
+                "differential": 0.05,
+                "psa": 0.02
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differential": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differential": 0.031,
+                "psa": 0.009
+            }
+        },
+        "variants": [],
+        "source_page": 67
+    },
+    {
+        "brand": "900 Global",
+        "name": "Origin",
+        "description": "ORIGIN\nCOVER: RB 93™ HYBRID REACTIVE\nCORE: ELLIPSE™ A.I. CORE\nFINISH: POWER EDGE™\nCOLOR: SAPPHIRE/SKY/PURPLE\nSKU: GOI",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.47,
+                "differential": 0.05,
+                "psa": 0.02
+            },
+            "15 lb": {
+                "rg": 2.48,
+                "differential": 0.05,
+                "psa": 0.02
+            },
+            "14 lb": {
+                "rg": 2.49,
+                "differential": 0.05,
+                "psa": 0.02
+            },
+            "13 lb": {
+                "rg": 2.56,
+                "differential": 0.034,
+                "psa": 0.011
+            },
+            "12 lb": {
+                "rg": 2.58,
+                "differential": 0.031,
+                "psa": 0.009
+            }
+        },
+        "variants": [],
+        "source_page": 67
+    },
+    {
+        "brand": "900 Global",
+        "name": "Cove",
+        "description": "COVE\nCOVER: RB 85™ HYBRID REACTIVE\nCORE: MAGNA™ A.I. CORE\nFINISH: 4000-GRIT ABRALON®\nCOLOR: BLUE/SAND/TEAL\nSKU: GVC",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.48,
+                "differential": 0.043
+            },
+            "15 lb": {
+                "rg": 2.49,
+                "differential": 0.044
+            },
+            "14 lb": {
+                "rg": 2.5,
+                "differential": 0.043
+            },
+            "13 lb": {
+                "rg": 2.58,
+                "differential": 0.047
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differential": 0.037
+            }
+        },
+        "variants": [],
+        "source_page": 68
+    },
+    {
+        "brand": "900 Global",
+        "name": "Ember",
+        "description": "EMBER\nCOVER: RB 82™ PEARL REACTIVE\nCORE: MAGNA™ A.I. CORE\nFINISH: POWER EDGE™\nCOLOR: RED/ORANGE/CHARCOAL\nSKU: GMR",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.48,
+                "differential": 0.043
+            },
+            "15 lb": {
+                "rg": 2.49,
+                "differential": 0.044
+            },
+            "14 lb": {
+                "rg": 2.5,
+                "differential": 0.043
+            },
+            "13 lb": {
+                "rg": 2.58,
+                "differential": 0.047
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differential": 0.037
+            }
+        },
+        "variants": [],
+        "source_page": 68
+    },
+    {
+        "brand": "900 Global",
+        "name": "Zen 25",
+        "description": "ZEN 25\nCOVER: RB 83™ PEARL REACTIVE\nCORE: MEDITATE™\nSYMMETRIC A.I. CORE\nFINISH: POWER EDGE™\nCOLOR: RED/SILVER/BLACK\nSKU: GZT",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.47,
+                "differential": 0.053
+            },
+            "15 lb": {
+                "rg": 2.48,
+                "differential": 0.053
+            },
+            "14 lb": {
+                "rg": 2.49,
+                "differential": 0.053
+            },
+            "13 lb": {
+                "rg": 2.58,
+                "differential": 0.047
+            },
+            "12 lb": {
+                "rg": 2.64,
+                "differential": 0.037
+            }
+        },
+        "variants": [],
+        "source_page": 70
+    },
+    {
+        "brand": "900 Global",
+        "name": "Global Onyx Clear",
+        "description": "GLOBAL ONYX CLEAR\nCOVER: CLEAR POLYESTER\nCORE: 3- PIECE CORE\nFINISH: 3500-GRIT POLISHED\nCOLOR: ONYX BLACK\nSKU: GOX",
+        "specifications": {
+            "16 lb": {
+                "rg": 2.68,
+                "differential": 0.006
+            },
+            "15 lb": {
+                "rg": 2.69,
+                "differential": 0.006
+            },
+            "14 lb": {
+                "rg": 2.69,
+                "differential": 0.006
+            }
+        },
+        "variants": [],
+        "source_page": 70
+    }
+]
