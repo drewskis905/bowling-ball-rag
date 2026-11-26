@@ -75,7 +75,7 @@ collection.upsert(ids = ids,
 print(f"Documents stored in ChromaDB: {collection.count()}")
 
 # Test semantic search
-question = "What is the coverstock of the Hustle X-Ray?"
+question = "Which bowling balls use a polyester coverstock?"
 
 # Convert the question into an embedding
 query_embedding = model.encode([question])
@@ -91,4 +91,6 @@ for i in range(len(results["ids"][0])):
     print(f"Model:", metadata["model"])
     print(f"Variant:", metadata["variant"])
     print(f"Source page:", metadata["source_page"])
-    print(f"Distance:", results["distances"][0][i])
+    print(f"Distance:", results["distances"][0][i]) # Results include a distance value (smaller distance means a closer match)
+    print("\nRetrieved document:")
+    print(results["documents"][0][i])
