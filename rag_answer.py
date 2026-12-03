@@ -113,7 +113,7 @@ Rules:
 response = chat(
     model = "qwen2.5:3b",
     messages = [
-        {"role": "system", "context": system_prompt},
+        {"role": "system", "content": system_prompt},
         {
             "role": "user",
             "content": (
@@ -128,3 +128,5 @@ response = chat(
 # Display final answer
 print("\nGenerated answer:")
 print(response.message.content)
+
+# Test question: What are the RG and PSA values for the 14-pound Origin EX?
