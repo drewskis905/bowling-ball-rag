@@ -25,7 +25,7 @@ data = collection.get(include = ["documents", "metadatas"])
 
 ids = data["ids"]
 documents = data["documents"]
-metadatas = data["documents"]
+metadatas = data["metadatas"]
 
 document_by_id = dict(zip(ids, documents))
 metadata_by_id = dict(zip(ids, metadatas))
@@ -112,7 +112,7 @@ Rules:
 
 response = chat(
     model = "qwen2.5:3b",
-    message = [
+    messages = [
         {"role": "system", "context": system_prompt},
         {
             "role": "user",
