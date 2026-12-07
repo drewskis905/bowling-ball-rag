@@ -11,11 +11,15 @@ import chromadb
 from ollama import chat
 from rank_bm25 import BM25Okapi
 from sentence_transformers import SentenceTransformer
+import time
 
 # Choose retrieval design
 retrieval_method = "semantic" # change to "hybrid" for design 2
 
 question = input("Enter your Question: ")
+
+# Start measuring total response time
+start_time = time.perf_counter()
 
 # Load exisiting ChromaDB collection
 client = chromadb.PersistentClient(path = "./chroma_db")
@@ -125,8 +129,16 @@ response = chat(
     options = {"temperature": 0}
 )
 
+# Stop measuring response time
+end_time = time.perf_counter()
+
+# Calculate elapsed time in seconds
+response_time = end_time - start_time
+
 # Display final answer
 print("\nGenerated answer:")
 print(response.message.content)
+
+print(f"\nTotal response time: {response_time:.2f} seconds")
 
 # Test question: What are the RG and PSA values for the 14-pound Origin EX?
